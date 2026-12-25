@@ -1,0 +1,7 @@
+/tokdust
+*.exe
+*.out
+*.test
+coverage.txt
+tokdust-report.html
+.DS_Store
