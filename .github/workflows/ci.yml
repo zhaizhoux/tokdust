@@ -46,6 +46,6 @@ jobs:
           go build -o ./tokdust ./cmd/tokdust
           ./tokdust --demo
           ./tokdust ignore --demo
-          ./tokdust check --demo --format json > /dev/null
-          ./tokdust check --demo --format sarif > /dev/null
+          ./tokdust scan --demo --format json > /dev/null
+          ./tokdust scan --demo --format sarif > /dev/null
           ./tokdust check . --budget 500k
